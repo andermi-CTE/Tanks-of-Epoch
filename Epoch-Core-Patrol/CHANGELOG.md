@@ -1,5 +1,12 @@
 # Tanks of Epoch
 
+## 1.1.2 — 2026-12-05
+
+- Finalized Week 17 teacher slides and instructions after the master-protocol review.
+- Kept commit-and-push guidance conditional on changed files. Removed unnecessary GitHub-grading and Project Log reminders from daily materials; Project Log refinement remains planned for Christmas break.
+- Preserved the full-library sequence, two-question exit tickets, and December 17 test preparation.
+- Verified all 15 teacher PDFs remain readable. Game code, student files, and the RPG backup are unchanged.
+
 ## 1.1.1 — 2026-12-05
 
 - Aligned the complete Week 17 teacher materials with the full asset catalog, from Monday installation through Friday preparation for the December 17 test.

@@ -2,7 +2,7 @@
 
 These are teacher-project copies customized for Tanks of Epoch. They are not student project files. Each weekday folder contains three PDFs: slides, Student Instructions, and a printable snapshot of the native Google Docs exit ticket. The game does not load these files.
 
-The [teacher Week 17 folder in Google Drive](https://drive.google.com/drive/folders/1dPwiYKR_sh_kytK9JTJTl7N-fJ4oN0KC) contains the current review copies and editable exit tickets. This repository snapshot accompanies version 1.1.1.
+The [teacher Week 17 folder in Google Drive](https://drive.google.com/drive/folders/1dPwiYKR_sh_kytK9JTJTl7N-fJ4oN0KC) contains the current review copies and editable exit tickets. This repository snapshot accompanies version 1.1.2.
 
 - Monday, December 7: download/install the library; choose and type floor and wall paths.
 - Tuesday, December 8: choose from five NPCs and five portals; retain Monday's entries.

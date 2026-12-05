@@ -15,7 +15,7 @@ The Week 17 artwork entries customize your home, not the shooter arena.
 
 ## Full asset catalog
 
-Version 1.1.1 includes the complete [Week 17 teacher materials](Epoch-Core-Patrol/teacher-materials/Week-17/README.md), with three files per weekday and Friday test preparation.
+Version 1.1.2 includes the complete [Week 17 teacher materials](Epoch-Core-Patrol/teacher-materials/Week-17/README.md), with three files per weekday and Friday test preparation.
 
 Open `Epoch-Core-Patrol/game/asset-library.html` to browse 100 new 32 × 32 PNG assets: 50 floors, 25 walls, and five each for NPCs, portals, exits, save points, and optional review points. Filter by theme, preview your home, and type the displayed `GAME_ART` block into `game/pack.js`. The catalog works offline and does not modify your files. Existing 18 lesson images remain available.
 
