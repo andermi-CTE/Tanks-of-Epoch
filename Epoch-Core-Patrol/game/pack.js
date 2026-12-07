@@ -1,5 +1,11 @@
 // Tanks of Epoch. Edit your home, dialogue, and game here.
 // Week 17: type your GAME_ART block above registerStudentPack.
+
+const GAME_ART = {
+  floor: "assets/floor-wood-planks.png",
+  wall: "assets/wall-stone-castle-large-blocks.png"
+};
+
 registerStudentPack({
   "schemaVersion": 1,
   "manifest": {
