@@ -39,8 +39,10 @@ registerStudentPack({
         "id": "coach",
         "name": "The Oracle",
         "dialogueKey": "mission",
-        "tileX": 4,
-        "tileY": 2
+        "tileX": 2,
+        "tileY": 1,
+        "width": 150,
+        "height": 150
       },
       {
         "type": "portal",
