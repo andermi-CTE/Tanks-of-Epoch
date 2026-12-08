@@ -4,7 +4,8 @@
 const GAME_ART = {
   floor: "assets/floor-wood-planks.png",
   wall: "assets/wall-stone-castle-large-blocks.png",
-   npc: "assets/npc-forest-guide.png"
+   npc: "assets/npc-forest-guide.png",
+   portal: "assets/portal-neon-rift.png"
 };
 
 registerStudentPack({
@@ -48,8 +49,8 @@ registerStudentPack({
         "levelId": "epoch_patrol_level",
         "tileX": 14,
         "tileY": 4,
-        "width": 48,
-        "height": 48
+        "width": 100,
+        "height": 100
       },
       {
         "type": "savePoint",
