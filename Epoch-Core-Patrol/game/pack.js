@@ -3,7 +3,8 @@
 
 const GAME_ART = {
   floor: "assets/floor-wood-planks.png",
-  wall: "assets/wall-stone-castle-large-blocks.png"
+  wall: "assets/wall-stone-castle-large-blocks.png",
+   npc: "assets/npc-forest-guide.png"
 };
 
 registerStudentPack({
