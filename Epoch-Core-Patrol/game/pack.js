@@ -41,8 +41,8 @@ registerStudentPack({
         "dialogueKey": "mission",
         "tileX": 2,
         "tileY": 1,
-        "width": 150,
-        "height": 150
+        "width": 32,
+        "height": 32
       },
       {
         "type": "portal",
