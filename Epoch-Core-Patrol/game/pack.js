@@ -4,8 +4,10 @@
 const GAME_ART = {
   floor: "assets/floor-wood-planks.png",
   wall: "assets/wall-stone-castle-large-blocks.png",
-   npc: "assets/npc-forest-guide.png",
-   portal: "assets/portal-neon-rift.png"
+  npc: "assets/npc-forest-guide.png",
+  portal: "assets/portal-neon-rift.png",
+  exit: "assets/exit-castle-door.png",
+  savePoint: "assets/savepoint-campfire.png"
 };
 
 registerStudentPack({
@@ -59,7 +61,9 @@ registerStudentPack({
         "id": "save",
         "name": "Save",
         "tileX": 12,
-        "tileY": 8
+        "tileY": 8,
+        "width": 64,
+        "height": 64
       },
       {
         "type": "submitPoint",
